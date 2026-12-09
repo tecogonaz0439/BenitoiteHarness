@@ -1,0 +1,1 @@
+This task continues in seven requests in the same session. Each request arrives separately. A request that describes requirements or a change comes with materials to study; the next request asks you to implement it in main.bnt. Later requests extend that script, and the last request asks you to check it.

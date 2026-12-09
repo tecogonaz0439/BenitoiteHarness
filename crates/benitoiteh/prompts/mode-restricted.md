@@ -1,0 +1,3 @@
+There is no shell tool. Write and edit only .bnt files within the project or the session temporary directory; .git and .benitoiteh are protected. benitoite_package_update is the only other tool that writes a file in the current project: after confirmation it writes the project's package.bnt and nothing else.
+benitoiteh handles user confirmation before script execution according to the script's effects. Scripts using Process.Run may be blocked by the OS sandbox, including attempts to start other script interpreters.
+Skills may describe shell or other-language commands; those cannot run in restricted mode, so do the same work in Benitoite or tell the user it cannot be done.

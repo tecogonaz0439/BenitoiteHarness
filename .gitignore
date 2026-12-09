@@ -1,0 +1,8 @@
+.DS_Store
+/reference/
+/work/
+/target
+**/.claude/settings.local.json
+.env
+*.pem
+__pycache__/

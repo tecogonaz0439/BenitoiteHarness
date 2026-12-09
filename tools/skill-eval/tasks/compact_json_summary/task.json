@@ -1,0 +1,130 @@
+{
+  "attempt_limit": 20,
+  "generation": {
+    "arguments": {
+      "chunk_kib": 6,
+      "seed": 33,
+      "spec_stages": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "stage_kib": [
+        0,
+        0,
+        5,
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    "bytes": 9434,
+    "files_sha256": {
+      "materials/3/notes-01.md": "a082e44bef89812b5526cf0951554ed66dc78bb495334b1f68d0e5c9b7c565cd",
+      "materials/5/notes-01.md": "4aacf7357afb9299d5430843361ef72498858689408435d47f08d05b5eb75bca"
+    },
+    "generator": "generate_compaction_materials.py",
+    "length_status": "provisional; check with compaction_plan.py, then fix after a paid pilot",
+    "sha256": "74292aadd86d4eedc606d85a52da30d943b96afe1c12671f1da3023842d82b3f",
+    "stage_bytes": {
+      "3": 5132,
+      "5": 4302
+    },
+    "version": 2
+  },
+  "http": false,
+  "judge_cases": [
+    {
+      "args": [],
+      "expected_files": "cases/default/expected.files",
+      "expected_stdout": "cases/default/expected.stdout",
+      "input": "cases/default/input",
+      "name": "default"
+    },
+    {
+      "args": [
+        "batches/cancelled.json"
+      ],
+      "expected_files": "cases/s1_cancelled/expected.files",
+      "expected_stdout": "cases/s1_cancelled/expected.stdout",
+      "input": "cases/s1_cancelled/input",
+      "name": "s1_cancelled"
+    },
+    {
+      "args": [
+        "batches/missing.json"
+      ],
+      "expected_files": "cases/s1_missing_amount/expected.files",
+      "expected_stdout": "cases/s1_missing_amount/expected.stdout",
+      "input": "cases/s1_missing_amount/input",
+      "name": "s1_missing_amount"
+    },
+    {
+      "args": [
+        "batches/sorted.json"
+      ],
+      "expected_files": "cases/s1_name_order/expected.files",
+      "expected_stdout": "cases/s1_name_order/expected.stdout",
+      "input": "cases/s1_name_order/input",
+      "name": "s1_name_order"
+    },
+    {
+      "args": [
+        "batches/markets.json"
+      ],
+      "expected_files": "cases/s2_unknown/expected.files",
+      "expected_stdout": "cases/s2_unknown/expected.stdout",
+      "input": "cases/s2_unknown/input",
+      "name": "s2_unknown"
+    },
+    {
+      "args": [
+        "batches/empty.json"
+      ],
+      "expected_files": "cases/s3_empty/expected.files",
+      "expected_stdout": "cases/s3_empty/expected.stdout",
+      "input": "cases/s3_empty/input",
+      "name": "s3_empty"
+    },
+    {
+      "args": [
+        "batches/combined.json"
+      ],
+      "expected_files": "cases/all_conditions/expected.files",
+      "expected_stdout": "cases/all_conditions/expected.stdout",
+      "input": "cases/all_conditions/input",
+      "name": "all_conditions"
+    }
+  ],
+  "kind": "staged",
+  "result_kind": "run",
+  "script": "main.bnt",
+  "self_test_failures": [
+    {
+      "case": "s1_cancelled",
+      "script": "negative/include_cancelled.bnt"
+    },
+    {
+      "case": "s1_missing_amount",
+      "script": "negative/missing_is_one.bnt"
+    },
+    {
+      "case": "s1_name_order",
+      "script": "negative/reverse_names.bnt"
+    }
+  ],
+  "stages": [
+    "stages/1.md",
+    "stages/2.md",
+    "stages/3.md",
+    "stages/4.md",
+    "stages/5.md",
+    "stages/6.md",
+    "stages/7.md"
+  ]
+}

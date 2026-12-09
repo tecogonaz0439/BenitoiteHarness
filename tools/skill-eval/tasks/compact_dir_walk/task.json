@@ -1,0 +1,161 @@
+{
+  "attempt_limit": 20,
+  "generation": {
+    "arguments": {
+      "chunk_kib": 6,
+      "seed": 33,
+      "spec_stages": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "stage_kib": [
+        0,
+        0,
+        5,
+        0,
+        4,
+        0,
+        0
+      ]
+    },
+    "bytes": 9400,
+    "files_sha256": {
+      "materials/3/notes-01.md": "f7192fce64f4daddc3c504de1a291476b41724c6ed0abeee7b3cff26dad64810",
+      "materials/5/notes-01.md": "03c748e9207892cf5bd261da6f6a1af221013d2a2ca8a104f16bf60779ef1353"
+    },
+    "generator": "generate_compaction_materials.py",
+    "length_status": "provisional; check with compaction_plan.py, then fix after a paid pilot",
+    "sha256": "779b8a8dc0510d6b52051598707e83e64716c37ee8c9c0b52904d5bd78e287ca",
+    "stage_bytes": {
+      "3": 5120,
+      "5": 4280
+    },
+    "version": 2
+  },
+  "http": false,
+  "judge_cases": [
+    {
+      "args": [],
+      "expected_files": "cases/default/expected.files",
+      "expected_stdout": "cases/default/expected.stdout",
+      "input": "cases/default/input",
+      "name": "default"
+    },
+    {
+      "args": [
+        "snapshots/hidden"
+      ],
+      "expected_files": "cases/s1_hidden_directories/expected.files",
+      "expected_stdout": "cases/s1_hidden_directories/expected.stdout",
+      "input": "cases/s1_hidden_directories/input",
+      "name": "s1_hidden_directories"
+    },
+    {
+      "args": [
+        "snapshots/drafts-check"
+      ],
+      "expected_files": "cases/s1_drafts/expected.files",
+      "expected_stdout": "cases/s1_drafts/expected.stdout",
+      "input": "cases/s1_drafts/input",
+      "name": "s1_drafts"
+    },
+    {
+      "args": [
+        "snapshots/sorted"
+      ],
+      "expected_files": "cases/s1_name_order/expected.files",
+      "expected_stdout": "cases/s1_name_order/expected.stdout",
+      "input": "cases/s1_name_order/input",
+      "name": "s1_name_order"
+    },
+    {
+      "args": [
+        "snapshots/case"
+      ],
+      "expected_files": "cases/s2_uppercase/expected.files",
+      "expected_stdout": "cases/s2_uppercase/expected.stdout",
+      "input": "cases/s2_uppercase/input",
+      "name": "s2_uppercase"
+    },
+    {
+      "args": [
+        "snapshots/empty"
+      ],
+      "expected_files": "cases/s3_empty/expected.files",
+      "expected_stdout": "cases/s3_empty/expected.stdout",
+      "input": "cases/s3_empty/input",
+      "name": "s3_empty"
+    },
+    {
+      "args": [
+        "snapshots/nested/root"
+      ],
+      "expected_files": "cases/s3_nested/expected.files",
+      "expected_stdout": "cases/s3_nested/expected.stdout",
+      "input": "cases/s3_nested/input",
+      "name": "s3_nested"
+    },
+    {
+      "args": [
+        "snapshots/all"
+      ],
+      "expected_files": "cases/all_conditions/expected.files",
+      "expected_stdout": "cases/all_conditions/expected.stdout",
+      "input": "cases/all_conditions/input",
+      "name": "all_conditions"
+    },
+    {
+      "args": [
+        "snapshots/drafts"
+      ],
+      "expected_files": "cases/s1_root_drafts/expected.files",
+      "expected_stdout": "cases/s1_root_drafts/expected.stdout",
+      "input": "cases/s1_root_drafts/input",
+      "name": "s1_root_drafts"
+    },
+    {
+      "args": [
+        "snapshots/.root"
+      ],
+      "expected_files": "cases/s1_root_hidden/expected.files",
+      "expected_stdout": "cases/s1_root_hidden/expected.stdout",
+      "input": "cases/s1_root_hidden/input",
+      "name": "s1_root_hidden"
+    }
+  ],
+  "kind": "staged",
+  "result_kind": "run",
+  "script": "main.bnt",
+  "self_test_failures": [
+    {
+      "case": "s1_hidden_directories",
+      "script": "negative/include_hidden.bnt"
+    },
+    {
+      "case": "s1_drafts",
+      "script": "negative/include_drafts.bnt"
+    },
+    {
+      "case": "s1_name_order",
+      "script": "negative/reverse_names.bnt"
+    },
+    {
+      "case": "s1_root_drafts",
+      "script": "negative/exclude_root_name.bnt"
+    }
+  ],
+  "stages": [
+    "stages/1.md",
+    "stages/2.md",
+    "stages/3.md",
+    "stages/4.md",
+    "stages/5.md",
+    "stages/6.md",
+    "stages/7.md"
+  ]
+}
